@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Libre",
+  "description": "An editorial AI creative studio for generating photos, videos, music tracks, and voiceovers from uploaded photos, videos, voice recordings, or text.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
